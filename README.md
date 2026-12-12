@@ -13,7 +13,7 @@ Personal collection of [Agent Skills](https://docs.claude.com/en/docs/agents-and
 **Claude Code (`claudemy` command, recommended)** — add to `~/.zshrc`:
 
 ```sh
-source "$HOME/gitpersonal/skills/scripts/claude-skills.zsh"
+claudemy() { command claude --plugin-dir "$HOME/gitpersonal/skills" "$@"; }
 ```
 
 Then run `claudemy` instead of `claude` to start a session with `--plugin-dir <this repo>`; all arguments pass through. Skills are read live from the working tree and appear as `skills:<name>`. Plain `claude` stays unchanged.
