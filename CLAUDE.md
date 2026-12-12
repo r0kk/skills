@@ -11,7 +11,7 @@ skills/<skill-name>/        One folder per skill (the source of truth)
   assets/                   Optional. Templates, icons and other files used in output
   scripts/                  Optional. Executable helpers the skill calls
   agents/                   Optional. Per-platform metadata (e.g. openai.yaml)
-scripts/                    Repo tooling: validate.sh, claude-skills.zsh (zsh wrapper that loads this repo via --plugin-dir)
+scripts/                    Repo tooling: validate.sh, claude-skills.zsh (defines `claudemy` = claude with this repo via --plugin-dir)
 .claude-plugin/             plugin.json (repo root is one plugin) + marketplace.json
 ```
 
