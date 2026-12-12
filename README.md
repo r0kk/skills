@@ -10,6 +10,14 @@ Personal collection of [Agent Skills](https://docs.claude.com/en/docs/agents-and
 
 ## Usage
 
+**Claude Code (auto-load on every launch, recommended)** — add to `~/.zshrc`:
+
+```sh
+source "$HOME/gitpersonal/skills/scripts/claude-skills.zsh"
+```
+
+This wraps `claude` so each session gets `--plugin-dir <this repo>`. Skills are read live from the working tree and appear as `skills:<name>`. Run `command claude` to skip it once.
+
 **Claude Code (as a plugin marketplace)**
 
 ```
