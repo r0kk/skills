@@ -1,0 +1,14 @@
+interface:
+  display_name: Write Practical Psychology
+  short_description: Plan and write psychology books readers can put to use
+  default_prompt: Use $write-practical-psychology to outline a book for readers who
+    agree to requests and regret it later.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true
