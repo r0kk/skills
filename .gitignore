@@ -1,0 +1,10 @@
+# Skill archives (build locally when needed)
+*.skill
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/
+
+# Local Claude Code settings
+.claude/settings.local.json

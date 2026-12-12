@@ -1,0 +1,21 @@
+{
+  "name": "skills",
+  "owner": {
+    "name": "Rok"
+  },
+  "metadata": {
+    "description": "Personal collection of Agent Skills for Claude",
+    "version": "0.1.0"
+  },
+  "plugins": [
+    {
+      "name": "skills",
+      "description": "All skills in this repository",
+      "source": "./",
+      "strict": false,
+      "skills": [
+        "./skills/write-practical-psychology"
+      ]
+    }
+  ]
+}
